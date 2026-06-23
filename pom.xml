@@ -6,13 +6,13 @@
     <version>24</version>
   </parent>
   <artifactId>plexus-io</artifactId>
-  <version>3.6.0-lineaje-03</version>
+  <version>3.6.0-lineaje-02</version>
   <name>Plexus IO Components</name>
   <scm>
     <connection>scm:git:ncp-dev-lineaje-plexus-io</connection>
     <developerConnection>scm:git:ncp-dev-lineaje-plexus-io</developerConnection>
     <url>ncp-dev-lineaje-plexus-io</url>
-    <tag>3.6.0-lineaje-03</tag>
+    <tag>3.6.0-lineaje-02</tag>
   </scm>
   <issueManagement>
     <system>jira</system>
